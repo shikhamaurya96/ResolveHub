@@ -142,3 +142,5 @@ dist
 .svelte-kit
 
 # End of https://www.toptal.com/developers/gitignore/api/node
+# multer temp uploads (pushed to Cloudinary, then deleted)
+public/temp/
